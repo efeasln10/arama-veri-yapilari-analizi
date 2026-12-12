@@ -60,7 +60,7 @@ bool siraliDiziIkiliArama(const SiraliDizi* dizi, uint32_t key){
     return false;
 }
 
-void siraliDiziSil(SiraliDizi* dizi){
+void siraliDiziYokEt(SiraliDizi* dizi){
     if(dizi != NULL){
         free(dizi->data);
         free(dizi);

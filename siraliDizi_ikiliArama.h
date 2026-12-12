@@ -16,7 +16,7 @@ typedef struct {
 
 SiraliDizi* siraliDiziOlustur(const uint32_t* keys, size_t size);
 bool siraliDiziIkiliArama(const SiraliDizi* dizi, uint32_t key);
-void siraliDiziSil(SiraliDizi* dizi);
+void siraliDiziYokEt(SiraliDizi* dizi);
 
 
 #ifdef __cplusplus
